@@ -27,8 +27,12 @@ def xem_bai_xe():
     return SUC_CHUA - len(bai_xe)
 
 def lay_xe(bien_so, gio_ra):
-    pass
-
+    for i, xe in enumerate(bai_xe):
+        if xe["bien_so"] == bien_so:
+            if gio_ra < xe["gio_vao"]:
+                return -1
+            return 0
+    return -1
 
 if __name__ == "__main__":
     print("Quản lý nhà gửi xe")
