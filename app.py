@@ -5,7 +5,7 @@ bai_xe = []
 # mỗi xe: {"bien_so": ..., "loai": ..., "gio_vao": ...}
 
 
-ddef gui_xe(bien_so, loai, gio_vao):
+def gui_xe(bien_so, loai, gio_vao):
     if len(bai_xe) >= SUC_CHUA:
         return False
     if loai not in GIA_CO_BAN:
